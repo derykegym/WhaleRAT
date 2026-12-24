@@ -1,7 +1,7 @@
 {
-  "BOT_TOKEN":      "YOUR_TELEGRAM_BOT_TOKEN",
-  "ADMIN_ID":       "YOUR_TELEGRAM_USER_ID",
+  "BOT_TOKEN":      "8589846058:AAG_lSLTeW9Y92raS53Pwt6BrRCELdodaU4",
+  "ADMIN_ID":       "8578490973",
   "PORT":           8080,
-  "ADMIN_CODE":     "your_panel_login_code",
-  "ADMIN_USERNAME": "your_panel_username"
+  "ADMIN_CODE":     "Qq011622",
+  "ADMIN_USERNAME": "Savior"
 }
